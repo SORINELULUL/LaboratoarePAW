@@ -1,0 +1,124 @@
+/* Stil 1  */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* 1. Antet */
+#antet {
+  background-color: #183BF0;
+  color: #FFFFFF;
+  padding: 20px;
+  text-align: center;
+}
+
+#antet h1 {
+  margin: 0 0 8px 0;
+}
+
+/* 2. Meniu de navigare  */
+nav {
+  background-color: #DDE3FD;
+  padding: 12px 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #183BF0;
+  color: #FFFFFF;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #0A2299;
+  color: #DDE3FD;
+}
+
+nav a.activ {
+  background-color: #0A2299;
+  outline: 2px solid #FFFFFF;
+}
+
+/* 3. Continut principal */
+#main {
+  background-color: #798EF6;
+  color: #0B132B;
+  padding: 25px;
+  min-height: 400px;
+}
+
+/* 4. Footer  */
+footer {
+  background-color: #0A2299;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.95rem;
+}
+
+/* 5. Imagini */
+img {
+  border: 5px solid #DDE3FD;
+  border-radius: 4px;
+}
+
+/* 6. Imagine animata  */
+img.animata {
+  display: block;
+  width: 20%;
+  box-sizing: border-box;
+  animation: oscileaza 5s steps(5) infinite alternate;
+}
+
+@keyframes oscileaza {
+  0% {
+    margin-left: 0%;
+  }
+  100% {
+    margin-left: 80%;
+  }
+}
+
+/* 7. Tabele  */
+table {
+  width: 90%;
+  margin-left: auto;
+  margin-right: 0;
+  border-collapse: collapse;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  background-color: #FFFFFF;
+}
+
+th, td {
+  border: 1px solid #0A2299;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #183BF0;
+  color: #FFFFFF;
+}
+
+tr:nth-child(even) {
+  background-color: #DDE3FD;
+}
+
+tr:nth-child(odd) {
+  background-color: #F4F6FF;
+}
